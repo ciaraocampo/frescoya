@@ -1,0 +1,12 @@
+FRESCOYA - Como usar el proyecto
+=================================
+OPCION 1 (la mas facil): doble clic en index.html
+  - Al finalizar una compra se descarga un archivo pedido-FY-XXXXXX.txt. Abrelo en VS Code.
+
+OPCION 2 (con PHP / XAMPP): copia esta carpeta completa a htdocs y abre http://localhost/frescoya/
+  - Las compras se guardan en data/pedidos.txt y las cuentas en data/usuarios.json.
+  - Prueba: http://localhost/frescoya/api.php?a=ping
+
+IMAGENES: guarda tus PNG en la carpeta img/ con estos nombres:
+  hero.png manzana.png platano.png fresa.png zanahoria.png brocoli.png jitomate.png aguacate.png lechuga.png
+VIDEO: guarda tu clip en video/clip.mp4
